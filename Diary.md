@@ -1,8 +1,11 @@
-## 2015年02月
-### 二十六号
-今天检查了域名的注册情况，初步选定SATRoad.com，尝试使用优惠码在GoDaddy注册域名，因为该优惠码限制中国区信用卡使用，故作罢。明日联系koo寻找合适的支付方式。
+## Feb. 2015
+### 26th
+Checked the domain status. Now we decide to start with SATRoad.com. I tried to register it at GoDaddy.com using its 99 cents promo code "99word" but failed because of my Chinese credit card. I will contact koo for help on payment tomorrow.
 
-### 二十七号
-今天重新梳理了第一阶段的习题集，此外，如果希望将来的界面和考试时的界面相似的话，应该参考一下[这个页面](http://freepdfbookdownloade.blogspot.jp/2013/04/the-official-sat-subject-tests-in.html)的页面扫图，p120页有范例。
+---
+### 27th
+Listed necessary practice books we may need for our database on [a Trello card](https://trello.com/c/WRh7zVbG). By the way, if we want the look of our front-end somehow like the test book, we should have a look at the layout of real test questions in the official guide book (an online preview is available [here](http://freepdfbookdownloade.blogspot.jp/2013/04/the-official-sat-subject-tests-in.html), starting from page 120).
 
-今天还调整了一下对wiki的编辑方式，当前我将wiki本身也Clone到本地进行编辑。本地的Markdown软件当前使用[Atom](https://atom.io/)，写一段时间后使用[GitHub for Windows](https://windows.github.com/) Commit一次。MarkdownPad2刚安装完用了几分钟就决定卸载掉了。
+I also adjusted the work flow I use on our GitHub wiki. Currently I decide to clone the wiki itself to my desktop PC and edit `.md` files using [Atom](https://atom.io/), and commit all the changes using [GitHub for Windows](https://windows.github.com/). I also tried MarkdownPad2, and uninstalled after few minutes, not because it's not good, but because it has limits for free users on some necessary features such as markdown-table support and autosave. Atom also has some drawbacks on soft wrap of Chinese, so I decide to change our diary to English.
+
+Hope I can one day integrate Atom with GitHub, as both are from GitHub Inc., I believe it won't take long -- maybe there are already lot of ways and I just missed them.
