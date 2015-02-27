@@ -22,3 +22,14 @@ In ownCloud's config I added the domain as a trusted domain.
 Now we need an SSL certification for our domain. Currently [StartSSL](https://www.startssl.com/?app=1)'s free one-year certification is not available, so we may need to try alternative ones -- most of them are paid ones.
 
 I also get in touch with a senior student from our university who has interests on our work.
+
+---
+### 28th
+Last day of the month, I finished to install the SSH certification on our site. Now we can visit https://www.satroad.com
+
+HTTP request will also be redirected to SSL pages. Further details can be found on **Website** wiki page.
+
+---
+## March
+
+### 1st
