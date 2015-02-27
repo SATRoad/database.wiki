@@ -25,9 +25,7 @@ I also get in touch with a senior student from our university who has interests 
 
 ---
 ### 28th
-Last day of the month, I finished to install the SSH certification on our site. Now we can visit https://www.satroad.com
-
-HTTP request will also be redirected to SSL pages. Further details can be found on **Website** wiki page.
+Last day of the month, I finished to install the SSH certification on our site. Now we can visit [**our SECURED homepage**](https://www.satroad.com). HTTP request will also be redirected to SSL pages. Further details can be found on **Website** wiki page.
 
 ---
 ## March
