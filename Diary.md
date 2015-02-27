@@ -9,3 +9,16 @@ Listed necessary practice books we may need for our database on [a Trello card](
 I also adjusted the work flow I use on our GitHub wiki. Currently I decide to clone the wiki itself to my desktop PC and edit `.md` files using [Atom](https://atom.io/), and commit all the changes using [GitHub for Windows](https://windows.github.com/). I also tried MarkdownPad2, and uninstalled after few minutes, not because it's not good, but because it has limits for free users on some necessary features such as markdown-table support and autosave. Atom also has some drawbacks on soft wrap of Chinese, so I decide to change our diary to English.
 
 Hope I can one day integrate Atom with GitHub, as both are from GitHub Inc., I believe it won't take long -- maybe there are already lot of ways and I just missed them.
+
+#### First domain
+Our first domain is `www.SATRoad.com`! Congratulations!
+
+> Koo is the billing contact of the domain, and I am the technical contact.
+
+Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](www.satroad.com/owncloud)
+
+In ownCloud's config I added the domain as a trusted domain.
+
+Now we need an SSL certification for our domain. Currently [StartSSL](https://www.startssl.com/?app=1)'s free one-year certification is not available, so we may need to try alternative ones -- most of them are paid ones.
+
+I also get in touch with a senior student from our university who has interests on our work.
