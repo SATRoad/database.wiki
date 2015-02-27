@@ -1,14 +1,19 @@
-#荆棘之路（SATRoad） Wiki
+# SATRoad Wiki
 
-欢迎来到荆棘之路（SATRoad）计划的维基页面。这里记录关于这个计划的点点滴滴。
+Welcome to the wiki page of SATRoad Project. This is a place we put down details of the project.
 
-##荆棘之路计划的目的
-荆棘之路计划旨在帮助计划前往美国大学本科留学的孩子们配套丰富的**习题库**，并结合数据化的习题库帮助孩子进行薄弱环节的归纳总结和重点攻关。
+## What is the purpose?
+This project aims at helping students who want to study in United States university with practice bank. We also plan to give it the ability to analysis students' weak point and select specified practices for them,
 
-##荆棘之路计划的主要内容
+## What is the plan?
+Practice Bank/Database
+Account and Track System
+Web Page for Visitors
+Analysis System
 
+## What do we do?
+Practices Logging
+Practices Sorting
 
-##荆棘之路计划的运行形势
-###人员组成
-###软硬件组成
-
+###Members
+###Tools We Use
