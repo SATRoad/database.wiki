@@ -4,7 +4,7 @@ Checked the domain status. Now we decide to start with SATRoad.com. I tried to r
 
 ---
 ### 27th
-Listed necessary practice books we may need for our database on [a Trello card](https://trello.com/c/WRh7zVbG). By the way, if we want the look of our front-end somehow like the test book, we should have a look at the layout of real test questions in the official guide book (an online preview is available [here](http://freepdfbookdownloade.blogspot.jp/2013/04/the-official-sat-subject-tests-in.html), starting from page 120).
+Listed necessary practice books we may need for our database on [a Trello card](https://trello.com/c/WRh7zVbG). By the way, if we want the look of our front-end somehow like the test book, we should have a look at the layout of real test questions in the official guide book (an online preview is available on [Google Books](https://books.google.co.jp/books?id=q1MhmBn0GRgC&lpg=PP1&dq=The%20Official%20SAT%20Subject%20Tests%20in%20Mathematics%20Levels&pg=PA122#v=onepage&q&f=false), what we need to see first starts from page 120).
 
 I also adjusted the work flow I use on our GitHub wiki. Currently I decide to clone the wiki itself to my desktop PC and edit `.md` files using [Atom](https://atom.io/), and commit all the changes using [GitHub for Windows](https://windows.github.com/). I also tried MarkdownPad2, and uninstalled after few minutes, not because it's not good, but because it has limits for free users on some necessary features such as markdown-table support and autosave. Atom also has some drawbacks on soft wrap of Chinese, so I decide to change our diary to English.
 
