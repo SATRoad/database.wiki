@@ -13,8 +13,6 @@ Hope I can one day integrate Atom with GitHub, as both are from GitHub Inc., I b
 #### First domain
 Our first domain is `www.SATRoad.com`! Congratulations!
 
-> Koo is the billing contact of the domain, and I am the technical contact.
-
 Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](www.satroad.com/owncloud)
 
 In ownCloud's config I added the domain as a trusted domain.
@@ -27,7 +25,9 @@ I also get in touch with a senior student from our university who has interests 
 ### 28th
 Last day of the month, I managed to install the SSH certification on our site. Now we can visit [**our SECURED homepage**](https://www.satroad.com). HTTP request will also be redirected to SSL pages. Further details can be found on **Website** wiki page.
 
-A sketch of possible web page will be uploaded tomorrow.
+Stackshare.io is a nice place to explore possible dev tools for our website.
+
+A sketch of possible web page view will be uploaded tomorrow.
 
 ---
 ## March

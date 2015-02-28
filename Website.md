@@ -2,7 +2,16 @@ This is a wiki page for website maintenance.
 
 ### Server
 
+---
 ### Domain
+Our first domain is `www.SATRoad.com`! Congratulations!
+
+> Koo is the billing contact of the domain, and I am the technical contact. The domain will expire in one year and I didn't choose auto-renew.
+
+Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](www.satroad.com/owncloud)
+
+In ownCloud's config I added the domain as a trusted domain.
+
 
 #### SSL Certificate
 ##### Key and Cert
@@ -21,4 +30,11 @@ On our server, the file at `/etc/apache2/sites-enabled/000-default` contains Vir
 ##### Decrypt Private Key
 [This article](https://major.io/2007/03/23/exporting-ssl-certificates-from-windows-to-linux/) has information on how to decrypt private key, thus avoid typing password for the key each time apache is restarted.
 
+---
 ### Email
+
+---
+### Cloud Drive
+
+---
+### Message
