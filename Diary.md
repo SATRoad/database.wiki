@@ -34,3 +34,8 @@ I have sketched a possible view of the web page, It will be uploaded tomorrow.
 # March
 
 ## 1st
+I placed order on two necessary reference books for our students on Amazon US. They will receive it in nearly half a month. One of the books is [*320 SAT Math Subject Test Problems arranged by Topic and Difficulty Level - Level 2*](http://www.amazon.com/Subject-Problems-arranged-Topic-Difficulty/dp/1499396678/ref=pd_bxgy_b_text_y) by Steve Warner. The way he sorts these questions by difficulties and topics is great and inspiring.
+
+Our Cloud Structure
+
+[](https://satroad.com/owncloud/public.php?service=files&t=f14c51c624f21c12f18386394ae356be&download)
