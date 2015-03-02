@@ -38,16 +38,4 @@ I placed order on two necessary reference books for our students on Amazon US. T
 
 Our Cloud Structure
 
-
-## 2nd
-### New ownCloud Server
-Our ownCloud server is uploaded to 8.0.0, I am still exploring the new features. Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions).
-
-For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
-If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownCloud failed to recognize the lower case "utf-8" and kept warning you. One solution is to change default charset setting in PHP from "utf-8" to "UTF-8", the other one is to wait for a fix in newer version ([ownCloud team is already on their way](https://github.com/owncloud/core/pull/14097)).
-
-
-### phpMyAdmin
-I also installed [phpMyAdmin](http://www.phpmyadmin.net/home_page/index.php) on our VPS today. Because Debian has the package in its package repositories, the installation is quite easy.
-
-A auto-config script follows the installation which requires you to provide username and password for administartor account in your MySQL because the script uses it to add an user and database for phpMyAdmin. However, the script also uses the password as the default password for the new user "phpMyAdmin" and stored it in its configuration file (`\etc\phpmyadmin\config-db.php` in our case), it's quite dangerous. So I edited the file and changed the password (please be aware that you also need to change the password of the user "phpMyAdmin" in your MySQL to meet the edit). The new password itself is not of great importance because the related accout "phpmyadmin" has no privileges on any database except all privileges of database "phpmyadmin" which is used for the package only.
+[](https://satroad.com/owncloud/public.php?service=files&t=f14c51c624f21c12f18386394ae356be&download)

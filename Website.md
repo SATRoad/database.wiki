@@ -31,31 +31,10 @@ On our server, the file at `/etc/apache2/sites-enabled/000-default` contains Vir
 [This article](https://major.io/2007/03/23/exporting-ssl-certificates-from-windows-to-linux/) has information on how to decrypt private key, thus avoid typing password for the key each time apache is restarted.
 
 ---
-### SQL
-#### phpMyAdmin
-[phpMyAdmin](http://www.phpmyadmin.net/home_page/index.php) is installed on our VPS. Because Debian has the package in its package repositories, the installation is quite easy.
-
-A auto-config script follows the installation which requires you to provide username and password for administartor account in your MySQL because the script uses it to add an user and database for phpMyAdmin. However, the script also uses the password as the default password for the new user "phpMyAdmin" and stored it in its configuration file (`\etc\phpmyadmin\config-db.php` in our case), it's quite dangerous. So I edited the file and changed the password (please be aware that you also need to change the password of the user "phpMyAdmin" in your MySQL to meet the edit). The new password itself is not of great importance because the related accout "phpmyadmin" has no privileges on any database except all privileges of database "phpmyadmin" which is used for the package only.
-
-Visit [https://satroad.com/phpmyadmin](https://satroad.com/phpmyadmin) and log in using one of the MySQL accounts, now it's much easier to visit our database.
-
-I also added a user `playground` with the same password for test and play. It has all privileges on database `playground` and can only access from `localhost` (which means you need phpMyAdmin to use the account) and has limits listed below:
-```
-->     WITH MAX_QUERIES_PER_HOUR 100
-->          MAX_UPDATES_PER_HOUR 100
-->          MAX_CONNECTIONS_PER_HOUR 20
-->          MAX_USER_CONNECTIONS 2;
-```
-
----
 ### Email
 
 ---
 ### Cloud Drive
-> ownCloud 8.0.0
-> Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions). The default charset of apache2 should also be set to UTF-8, informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
 
-For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
-If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownCloud failed to recognize the lower case "utf-8" and kept warning you. One solution is to change default charset setting in PHP from "utf-8" to "UTF-8", the other one is to wait for a fix in newer version ([ownCloud team is already on their way](https://github.com/owncloud/core/pull/14097)).
 ---
 ### Message
