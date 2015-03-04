@@ -8,7 +8,7 @@ Our first domain is `www.SATRoad.com`! Congratulations!
 
 > Koo is the billing contact of the domain, and I am the technical contact. The domain will expire in one year and I didn't choose auto-renew.
 
-Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](www.satroad.com/owncloud)
+Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](https://www.satroad.com/owncloud)
 
 In ownCloud's config I added the domain as a trusted domain.
 

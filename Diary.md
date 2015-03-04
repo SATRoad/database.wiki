@@ -12,7 +12,7 @@ Hope I can one day integrate Atom with GitHub, as both are from GitHub Inc., I b
 ### First domain
 Our first domain is `www.SATRoad.com`! Congratulations!
 
-Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](www.satroad.com/owncloud)
+Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](https://www.satroad.com/owncloud)
 
 In ownCloud's config I added the domain as a trusted domain.
 
@@ -53,7 +53,7 @@ I also installed [phpMyAdmin](http://www.phpmyadmin.net/home_page/index.php) on 
 A auto-config script follows the installation which requires you to provide username and password for administartor account in your MySQL because the script uses it to add an user and database for phpMyAdmin. However, the script also uses the password as the default password for the new user "phpMyAdmin" and stored it in its configuration file (`\etc\phpmyadmin\config-db.php` in our case), it's quite dangerous. So I edited the file and changed the password (please be aware that you also need to change the password of the user "phpMyAdmin" in your MySQL to meet the edit). The new password itself is not of great importance because the related accout "phpmyadmin" has no privileges on any database except all privileges of database "phpmyadmin" which is used for the package only.
 
 ### Email Server
-We now begin to use email system provided by www.net.cn for our domain mail. Now we have `@satroad.com` mail addresses!
+We now begin to use email system provided by Aliyun for our domain mail. Now we have `@satroad.com` mail addresses!
 
 DNS zone file changed
 http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105
