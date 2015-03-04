@@ -49,6 +49,23 @@ I also added a user `playground` with the same password for test and play. It ha
 
 ---
 ### Email
+Currently we use email system provided by www.net.cn for our `@satroad.com` domain mail. To achieve this, [DNS zone file is changed](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105). Administrator Guide is [here](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623).
+
+
+CNAME for `mail` is **DISABLED** for security reason as we don't have a wildcard SSL certificate for sub-domains. Currently web login is only available through `qiye.aliyun.com`, which has complete SSL support. Username is your complete email address including `@satroad.com`.
+
+
+Mail List
+
+Forward
+
+Spam
+
+Filter Auto-tag
+
+Send mail as
+(Server Address: `smtp.satroad.com`, Port Number 465 SSL)
+CNAME in DNS Zone File for smtp is already added. So is it for `pop3.satroad.com`
 
 ---
 ### Cloud Drive
@@ -57,5 +74,6 @@ I also added a user `playground` with the same password for test and play. It ha
 
 For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
 If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownCloud failed to recognize the lower case "utf-8" and kept warning you. One solution is to change default charset setting in PHP from "utf-8" to "UTF-8", the other one is to wait for a fix in newer version ([ownCloud team is already on their way](https://github.com/owncloud/core/pull/14097)).
+
 ---
 ### Message
