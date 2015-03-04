@@ -82,3 +82,7 @@ Our first server's [hostname is changed](http://www.cyberciti.biz/faq/debian-cha
 127.0.0.1       SATRoad.Linode.0x0001 SATR0001
 ```
 Email from ownCloud can now be sent through smtp.satroad.com so our account can get notifications by email.
+
+[Testfor URL](./Diary)
+[Testfor URL](/Diary)
+[Testfor URL](Diary)
