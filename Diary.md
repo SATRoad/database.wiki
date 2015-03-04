@@ -83,6 +83,18 @@ Our first server's [hostname is changed](http://www.cyberciti.biz/faq/debian-cha
 ```
 Email from ownCloud can now be sent through smtp.satroad.com so our account can get notifications by email.
 
-[Testfor URL](./Diary)
-[Testfor URL](/Diary)
-[Testfor URL](Diary)
+
+## 4th
+URL Format and Behavior of GitHub Markdown is tested.
+
+### Test Markdown Support for Link: `[Text](URL)`
+
+For `[Text](./newpath)`, The HTML output is `<a href="./newpath">Text</a>` and the link created will point to `www.currentsite.com/currentpath/newpath`
+
+For `[Text](/newpath)`, The HTML output is `<a href="/newpath">Text</a>` and the link created will point to `www.currentsite.com/newpath`
+
+For `[Text](newpath)`, The HTML output is `<a href="newpath">Text</a>` and the link created will point to `www.currentsite.com/currentpath/newpath`
+
+> So if we want to add a link to another site like `www.anothersite.com` in Markdown using `[Text](URL)`, for the `URL` part we should always use URLs with `http(s)://` headers like `[Text](https://www.anothersite.com)`.
+>
+> If we use something like `[Text](www.anothersite.com)`, the link generated will point to `www.currentsite.com/currentpath/www.anothersite.com`.
