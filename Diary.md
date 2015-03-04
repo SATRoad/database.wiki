@@ -51,3 +51,34 @@ If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownC
 I also installed [phpMyAdmin](http://www.phpmyadmin.net/home_page/index.php) on our VPS today. Because Debian has the package in its package repositories, the installation is quite easy.
 
 A auto-config script follows the installation which requires you to provide username and password for administartor account in your MySQL because the script uses it to add an user and database for phpMyAdmin. However, the script also uses the password as the default password for the new user "phpMyAdmin" and stored it in its configuration file (`\etc\phpmyadmin\config-db.php` in our case), it's quite dangerous. So I edited the file and changed the password (please be aware that you also need to change the password of the user "phpMyAdmin" in your MySQL to meet the edit). The new password itself is not of great importance because the related accout "phpmyadmin" has no privileges on any database except all privileges of database "phpmyadmin" which is used for the package only.
+
+### Email Server
+We now begin to use email system provided by www.net.cn for our domain mail. Now we have `@satroad.com` mail addresses!
+
+DNS zone file changed
+http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105
+
+
+CNAME for `mail` is **DISABLED** for security reason as we don't have a wildcard SSL certificate for sub-domains. Currently web login is only available through `qiye.aliyun.com`, which has complete SSL support. Username is your complete email address including `@satroad.com`.
+
+http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623
+
+Mail List
+
+Forward
+
+Spam
+
+Filter Auto-tag
+
+Send mail as
+(Server Address: `smtp.satroad.com`, Port Number 465 SSL)
+CNAME in DNS Zone File for smtp is already added. So is it for `pop3.satroad.com`
+
+## 3rd
+### hostname
+Our first server's [hostname is changed](http://www.cyberciti.biz/faq/debian-change-hostname-permanently/) to SATRoad.Linode.0x0001 in `/etc/hostname`, `/etc/hosts` also added the line below
+```
+127.0.0.1       SATRoad.Linode.0x0001 SATR0001
+```
+Email from ownCloud can now be sent through smtp.satroad.com so our account can get notifications by email.
