@@ -98,3 +98,20 @@ For `[Text](newpath)`, The HTML output is `<a href="newpath">Text</a>` and the l
 > So if we want to add a link to another site like `www.anothersite.com` in Markdown using `[Text](URL)`, for the `URL` part we should always use URLs with `http(s)://` headers like `[Text](https://www.anothersite.com)`.
 >
 > If we use something like `[Text](www.anothersite.com)`, the link generated will point to `www.currentsite.com/currentpath/www.anothersite.com`.
+
+#### Subdomain Forward
+Current the subdomain `wiki.satroad.com` is forwarded to our [GitHub Wiki Page](https://github.com/SATRoad/database/wiki). The redirect type is 301 (Permanent), and we forward it with masking. Whether masking will not work for https, but I still use `https` to try to get into habit of SSL.
+
+Now we can have access to our wiki site by typing [wiki.satroad.com](http://wiki.satroad.com).
+
+[GitHub Pages](https://pages.github.com/) is a interesting place, maybe we can try it to quickly build a sample site.
+
+#### Mail on VPS
+Now our VPS can use `mail` command to send mail through our Aliyun smtp server. The package we use is [`SSMTP`](https://wiki.archlinux.org/index.php/SSMTP). The port used is port 25 with SSL/TLS enabled, however I still want to use port 465 but aliyun's server failed to response.
+
+## 5th
+I begin to study Aliyun's ECS (their name of the VPS host) today and have places order for a site. I think it's a good idea to try to deploy our image host on this site.
+
+In the future, all the questions can be converted to images with watermark and put them on our image host, and show students in the webpage. Aliyun has support for protecting our links from being used by others on image files.
+
+## 6th
