@@ -36,8 +36,6 @@ I have sketched a possible view of the web page, It will be uploaded tomorrow.
 ## 1st
 I placed order on two necessary reference books for our students on Amazon US. They will receive it in nearly half a month. One of the books is [*320 SAT Math Subject Test Problems arranged by Topic and Difficulty Level - Level 2*](http://www.amazon.com/Subject-Problems-arranged-Topic-Difficulty/dp/1499396678/ref=pd_bxgy_b_text_y) by Steve Warner. The way he sorts these questions by difficulties and topics is great and inspiring.
 
-Our Cloud Structure
-
 
 ## 2nd
 ### New ownCloud Server
@@ -55,25 +53,22 @@ A auto-config script follows the installation which requires you to provide user
 ### Email Server
 We now begin to use email system provided by Aliyun for our domain mail. Now we have `@satroad.com` mail addresses!
 
-DNS zone file changed
-http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105
-
+[DNS zone file was changed](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105) to use our domain for our mail address.
 
 CNAME for `mail` is **DISABLED** for security reason as we don't have a wildcard SSL certificate for sub-domains. Currently web login is only available through `qiye.aliyun.com`, which has complete SSL support. Username is your complete email address including `@satroad.com`.
 
-http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623
-
-Mail List
-
-Forward
-
-Spam
-
-Filter Auto-tag
-
-Send mail as
-(Server Address: `smtp.satroad.com`, Port Number 465 SSL)
-CNAME in DNS Zone File for smtp is already added. So is it for `pop3.satroad.com`
+> [A guide on how to add accounts.](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623)
+>
+> Mail Address List:
+> + `admin@satroad.com`
+> + `postmaster@satroad.com`
+> + `info@satroad.com`
+> + `support@satroad.com`
+>
+> All these mail addresses are currently forwarded to administrator's personal mail address with gmail's filters adding tags automatically. So spam filter level in these accounts should be turned off as gmail can already handle it.
+> We can also use our own client to send mails as "yourname@satroad.com"  
+>> (SMTP Server Address: `smtp.satroad.com`, Port Number 465, Authentication Type: SSL)
+> CNAME in DNS Zone File for smtp is already added. So is it for the POP3 server `pop3.satroad.com` and IMAP server `imap.satroad.com`
 
 ## 3rd
 ### hostname
@@ -99,14 +94,14 @@ For `[Text](newpath)`, The HTML output is `<a href="newpath">Text</a>` and the l
 >
 > If we use something like `[Text](www.anothersite.com)`, the link generated will point to `www.currentsite.com/currentpath/www.anothersite.com`.
 
-#### Subdomain Forward
+### Subdomain Forward for Wiki Site
 Current the subdomain `wiki.satroad.com` is forwarded to our [GitHub Wiki Page](https://github.com/SATRoad/database/wiki). The redirect type is 301 (Permanent), and we forward it with masking. Whether masking will not work for https, but I still use `https` to try to get into habit of SSL.
 
 Now we can have access to our wiki site by typing [wiki.satroad.com](http://wiki.satroad.com).
 
 [GitHub Pages](https://pages.github.com/) is a interesting place, maybe we can try it to quickly build a sample site.
 
-#### Mail on VPS
+### Mail on VPS
 Now our VPS can use `mail` command to send mail through our Aliyun smtp server. The package we use is [`SSMTP`](https://wiki.archlinux.org/index.php/SSMTP). The port used is port 25 with SSL/TLS enabled, however I still want to use port 465 but aliyun's server failed to response.
 
 ## 5th

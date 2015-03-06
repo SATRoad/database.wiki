@@ -55,27 +55,28 @@ I also added a user `playground` with the same password for test and play. It ha
 
 ---
 ### Email
-Currently we use email system provided by www.net.cn for our `@satroad.com` domain mail. To achieve this, [DNS zone file is changed](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105). Administrator Guide is [here](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623).
-
+Currently we use email system provided by www.net.cn for our `@satroad.com` domain mail. To achieve this, [DNS zone file was changed](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b1.10.ouQ48m&&knowledgeId=5867860&categoryId=8311105).
 
 CNAME for `mail` is **DISABLED** for security reason as we don't have a wildcard SSL certificate for sub-domains. Currently web login is only available through `qiye.aliyun.com`, which has complete SSL support. Username is your complete email address including `@satroad.com`.
 
+> [A guide on how to add accounts.](http://help.www.net.cn/knowledge_detail.htm?spm=5334.7473463.b2.1.Hl0V4e&categoryId=8311147&knowledgeId=5867623)
+>
+> Mail Address List:
+> + `admin@satroad.com`
+> + `postmaster@satroad.com`
+> + `info@satroad.com`
+> + `support@satroad.com`
+>
+> All these mail addresses are currently forwarded to administrator's personal mail address with gmail's filters adding tags automatically. So spam filter level in these accounts should be turned off as gmail can already handle it.
+> We can also use our own client to send mails as "yourname@satroad.com"  
+>> (SMTP Server Address: `smtp.satroad.com`, Port Number 465, Authentication Type: SSL)
+> CNAME in DNS Zone File for smtp is already added. So is it for the POP3 server `pop3.satroad.com` and IMAP server `imap.satroad.com`
 
-Mail List
-
-Forward
-
-Spam
-
-Filter Auto-tag
-
-Send mail as
-(Server Address: `smtp.satroad.com`, Port Number 465 SSL)
-CNAME in DNS Zone File for smtp is already added. So is it for `pop3.satroad.com`
+Now our VPS can use `mail` command to send mail through our Aliyun smtp server. The package we use is [`SSMTP`](https://wiki.archlinux.org/index.php/SSMTP). The port used is port 25 with SSL/TLS enabled(not confirmed), however I still want to use port 465 but aliyun's server failed to response.
 
 ---
 ### Cloud Drive
-> ownCloud 8.0.0
+> ownCloud 8.0.0 is installed.
 > Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions). The default charset of apache2 should also be set to UTF-8, informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
 
 For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
