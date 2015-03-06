@@ -12,6 +12,12 @@ Now we can have access to our ownCloud server by typing [www.satroad.com/ownclou
 
 In ownCloud's config I added the domain as a trusted domain.
 
+#### Subdomain Forward
+Current the subdomain `wiki.satroad.com` is forwarded to our [GitHub Wiki Page](https://github.com/SATRoad/database/wiki). The redirect type is 301 (Permanent), and we forward it with masking. Masking will not work for https, so it's a subdomain forward only. Guides for all the steps are [here](https://support.godaddy.com/help/article/422/manually-forwarding-or-masking-your-domain-name?prog_id=GoDaddy#add).
+
+Now we can have access to our wiki site by typing [wiki.satroad.com](http://wiki.satroad.com).
+
+We still hope to deploy the site on our own server, but maybe not now :<
 
 #### SSL Certificate
 ##### Key and Cert
