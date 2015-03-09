@@ -1,5 +1,10 @@
 This is a wiki page for website maintenance.
 
+### Structure
+![Our Software and Hardware Diagram](./Server_Structure.png)
+
+---
+
 ### Server
 
 ---
