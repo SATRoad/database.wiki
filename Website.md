@@ -41,6 +41,9 @@ On our server, the file at `/etc/apache2/sites-enabled/000-default` contains Vir
 ##### Decrypt Private Key
 [This article](https://major.io/2007/03/23/exporting-ssl-certificates-from-windows-to-linux/) has information on how to decrypt private key, thus avoid typing password for the key each time apache is restarted.
 
+##### Lack of Support on Android
+
+
 ---
 ### SQL
 #### phpMyAdmin
@@ -77,15 +80,58 @@ CNAME for `mail` is **DISABLED** for security reason as we don't have a wildcard
 >> (SMTP Server Address: `smtp.satroad.com`, Port Number 465, Authentication Type: SSL)
 > CNAME in DNS Zone File for smtp is already added. So is it for the POP3 server `pop3.satroad.com` and IMAP server `imap.satroad.com`
 
-Now our VPS can use `mail` command to send mail through our Aliyun smtp server. The package we use is [`SSMTP`](https://wiki.archlinux.org/index.php/SSMTP). The port used is port 25 with SSL/TLS enabled(not confirmed), however I still want to use port 465 but aliyun's server failed to response.
+Now our VPS can use `mail` command to send mail through our Aliyun smtp server. The package we use is [`SSMTP`](https://wiki.archlinux.org/index.php/SSMTP). The port used is port 25 with SSL/TLS disabled. Aliyun's smtp server doesn't support TLS and port 587, and `ssmpt` doesn't support SSL(?), that's why we use port 25 instead of 465 or 587.
 
 ---
 ### Cloud Drive
-> ownCloud 8.0.0 is installed.
-> Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions). The default charset of apache2 should also be set to UTF-8, informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
-
-For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
+#### ownCloud Installation
+ownCloud 8.0.0 is installed.
+> + Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions).
+> + The default charset of apache2 should also be set to UTF-8, informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
+>
+> For ownCloud 8.0.0 there is a bug on recognization of default PHP charset. Informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
 If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownCloud failed to recognize the lower case "utf-8" and kept warning you. One solution is to change default charset setting in PHP from "utf-8" to "UTF-8", the other one is to wait for a fix in newer version ([ownCloud team is already on their way](https://github.com/owncloud/core/pull/14097)).
+
+#### ownCloud Upgrade and Update
+[Upgrading Your ownCloud Server](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/upgrade.html)  
+[Updating ownCloud with the Updater App](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)
+
+> Please be aware that if you set strong directory permissions, you may need to [change some permissions](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html#setting-strong-permissions) for update (upgrade not included).
+
+##### Auto Update of ownCloud
+It is just like what's listed in [Updating ownCloud with the Updater App](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html).
+
+0. Backup ownCloud. Check [this](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/backup.html)
+
+1. First, change owner of ownCloud folder.(Check [this](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html#setting-strong-permissions)).
+``` bash
+  chown -R www-data:www-data /var/www/owncloud
+```
+
+2. Update using occ command. Check [this article](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)'s step 7 and its note.
+
+3. Set strong dictionary permission back using the script below.
+``` bash
+  #!/bin/bash
+  ocpath='/var/www/owncloud'
+  htuser='www-data'
+
+  find ${ocpath}/ -type f -print0 | xargs -0 chmod 0640
+  find ${ocpath}/ -type d -print0 | xargs -0 chmod 0750
+
+  chown -R root:${htuser} ${ocpath}/
+  chown -R ${htuser}:${htuser} ${ocpath}/apps/
+  chown -R ${htuser}:${htuser} ${ocpath}/config/
+  chown -R ${htuser}:${htuser} ${ocpath}/data/
+
+  chown root:${htuser} ${ocpath}/.htaccess
+  chown root:${htuser} ${ocpath}/data/.htaccess
+
+  chmod 0644 ${ocpath}/.htaccess
+  chmod 0644 ${ocpath}/data/.htaccess
+```
+
+4. All set.
 
 ---
 ### Message
