@@ -108,7 +108,10 @@ It is just like what's listed in [Updating ownCloud with the Updater App](https:
   chown -R www-data:www-data /var/www/owncloud
 ```
 
-2. Update using occ command. Check [this article](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)'s step 7 and its note.
+2. Update using occ command. Check [this article](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)'s step 7 and its note. The command is listed below.
+``` bash
+  sudo -u www-data php occ upgrade
+```
 
 3. Set strong dictionary permission back using the script below.
 ``` bash
