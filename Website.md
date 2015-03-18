@@ -9,13 +9,13 @@ This is a wiki page for website maintenance.
 
 ---
 ### Domain
-Our first domain is `www.SATRoad.com`! Congratulations!
+Our first domain is [www.SATRoad.com](https://www.SATRoad.com)! Congratulations!
 
 > Koo is the billing contact of the domain, and I am the technical contact. The domain will expire in one year and I didn't choose auto-renew.
 
-Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](https://www.satroad.com/owncloud)
+Now we can have access to our ownCloud server by typing [www.satroad.com/owncloud](https://www.satroad.com/owncloud) In ownCloud's config I added the domain as a trusted domain.
 
-In ownCloud's config I added the domain as a trusted domain.
+Our second domain is [www.SATClouds.com](http://www.SATClouds.com). This domain is used to separate direct accessible contents with sensitive contents. Public files and images will be deployed under this domain and its subdomains, in combination with Aliyun's OSS and CDN servers.
 
 #### Subdomain Forward
 Current the subdomain `wiki.satroad.com` is forwarded to our [GitHub Wiki Page](https://github.com/SATRoad/database/wiki). The redirect type is 301 (Permanent), and we forward it with masking. Masking will not work for https, so it's a subdomain forward only. Guides for all the steps are [here](https://support.godaddy.com/help/article/422/manually-forwarding-or-masking-your-domain-name?prog_id=GoDaddy#add).
