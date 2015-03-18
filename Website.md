@@ -1,7 +1,7 @@
 This is a wiki page for website maintenance.
 
 ### Structure
-![Our Software and Hardware Diagram](./Server_Structure.png)
+![Our Software and Hardware Diagram](./img/Server_Structure.png)
 
 ---
 
