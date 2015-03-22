@@ -99,6 +99,8 @@ If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownC
 > Please be aware that if you set strong directory permissions, you may need to [change some permissions](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html#setting-strong-permissions) for update (upgrade not included).
 
 ##### Auto Update of ownCloud
+> **NEVER TESTED YET**
+
 It is just like what's listed in [Updating ownCloud with the Updater App](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html).
 
 0. Backup ownCloud. Check [this](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/backup.html)
