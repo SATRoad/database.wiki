@@ -85,7 +85,7 @@ Now our VPS can use `mail` command to send mail through our Aliyun smtp server. 
 ---
 ### Cloud Drive
 #### ownCloud Installation
-ownCloud 8.0.0 is installed.
+ownCloud 8.0.2 is installed.
 > + Directory permissions are set according to this guide: [Setting Strong Directory Permissions](https://doc.owncloud.org/server/7.0/admin_manual/installation/installation_wizard.html#setting-strong-directory-permissions).
 > + The default charset of apache2 should also be set to UTF-8, informations are [here](https://forum.owncloud.org/viewtopic.php?t=26289&p=78985).
 >
@@ -97,46 +97,6 @@ If you set your default charset in `php.ini` to `utf-8` instead of `UTF-8`, ownC
 [Updating ownCloud with the Updater App](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)
 
 > Please be aware that if you set strong directory permissions, you may need to [change some permissions](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html#setting-strong-permissions) for update (upgrade not included).
-
-##### Auto Update of ownCloud
-> **NEVER TESTED YET**
-
-It is just like what's listed in [Updating ownCloud with the Updater App](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html).
-
-0. Backup ownCloud. Check [this](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/backup.html)
-
-1. First, change owner of ownCloud folder.(Check [this](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html#setting-strong-permissions)).
-``` bash
-  chown -R www-data:www-data /var/www/owncloud
-```
-
-2. Update using occ command. Check [this article](https://doc.owncloud.org/server/8.0/admin_manual/maintenance/update.html)'s step 7 and its note. The command is listed below.
-``` bash
-  sudo -u www-data php occ upgrade
-```
-
-3. Set strong dictionary permission back using the script below.
-``` bash
-  #!/bin/bash
-  ocpath='/var/www/owncloud'
-  htuser='www-data'
-
-  find ${ocpath}/ -type f -print0 | xargs -0 chmod 0640
-  find ${ocpath}/ -type d -print0 | xargs -0 chmod 0750
-
-  chown -R root:${htuser} ${ocpath}/
-  chown -R ${htuser}:${htuser} ${ocpath}/apps/
-  chown -R ${htuser}:${htuser} ${ocpath}/config/
-  chown -R ${htuser}:${htuser} ${ocpath}/data/
-
-  chown root:${htuser} ${ocpath}/.htaccess
-  chown root:${htuser} ${ocpath}/data/.htaccess
-
-  chmod 0644 ${ocpath}/.htaccess
-  chmod 0644 ${ocpath}/data/.htaccess
-```
-
-4. All set.
 
 ---
 ### Message
